@@ -32,4 +32,4 @@ By filtering out the noise and capturing token deployments the moment they drop,
 Get the latest version of the sniper detector and start monitoring feeds instantly.
 
 👉 **[Download from Releases](../../releases)**
-   
+    
